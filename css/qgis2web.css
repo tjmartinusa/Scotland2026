@@ -1,6 +1,6 @@
 
         #map {
-            background-color: #ffffff
+            background-color: #000038
         }
         html, body, #map {
 			overflow: hidden;
@@ -16,7 +16,7 @@
             padding: 6px 8px;
             font: 14px/16px Arial, Helvetica, sans-serif;
             background-color:#232323 !important;
-            color: #98f072 !important;
+            color: #00ff00 !important;
             box-shadow: 0 0 15px rgba(0,0,0,0.2);
             border-radius: 5px;
         }
@@ -61,9 +61,8 @@
         .leaflet-tooltip-left:before, .leaflet-tooltip-right:before {
             border: 0px;
         }
-        }
         .fa, .leaflet-container, a {
-            color: #98f072 !important;
+            color: #00ff00 !important;
         }
         .leaflet-control-zoom-in, .leaflet-control-zoom-out,
         .leaflet-control-locate a,
@@ -72,14 +71,14 @@
          .leaflet-control-measure {
             background-color: #232323 !important;
             border-radius: 0px !important;
-            color: #98f072 !important;
+            color: #00ff00 !important;
         }
         .abstract {
             font: bold 18px 'Lucida Console', Monaco, monospace;
             text-indent: 1px;
             background-color: #232323 !important;
             width: 30px !important;
-            color: #98f072 !important;
+            color: #00ff00 !important;
             height: 30px !important;
             text-align: center !important;
             line-height: 30px !important;
@@ -88,7 +87,7 @@
             padding: 6px 8px;
             font: 12px/1.5 "Helvetica Neue", Arial, Helvetica, sans-serif;
             background-color:#232323 !important;
-            color: #98f072 !important;
+            color: #00ff00 !important;
             box-shadow: 0 0 15px rgba(0,0,0,0.2);
             border-radius: 5px;
             max-width: 40%;
@@ -149,7 +148,7 @@
             height: 30px !important;
             border-radius: 0px !important;
             background-color: #232323 !important;
-            color: #98f072 !important;
+            color: #00ff00 !important;
             font-size: 13px;
             line-height: 30px;
             text-align: center;
@@ -161,7 +160,7 @@
 			flex-direction: column;
 			align-items: flex-end;
             background-color: #232323 !important;
-            color: #98f072 !important;
+            color: #00ff00 !important;
 
 		}
         .leaflet-control-layers-expanded {
@@ -176,7 +175,7 @@
         .leaflet-control-layers-expanded .leaflet-control-layers-toggle::after {
             content: '»';
             font-size: x-large;
-            color: #98f072 !important;
+            color: #00ff00 !important;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -195,7 +194,7 @@
             justify-content: center;
             align-items: center;
         }
-        .css_Cities_26 {
+        .css_Cities_27 {
             text-shadow: -2px -2px 0 #000000,
                 -2px -1px 0 #000000,
                 -2px 0px 0 #000000,
